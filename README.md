@@ -1,4 +1,14 @@
-# 🗄️ DB User Manager CLI (PHP)
+<h1>DB User Manager</h1>
+
+<p align="center">
+        <img src="https://img.shields.io/badge/Status-Finalizado-success"/>
+        <img src="https://img.shields.io/badge/Architecture-Hexagonal-blue"/>
+        <img src="https://img.shields.io/badge/PHP-8.1+-777BB4?logo=php&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Design-SOLID-green"/>
+        <img src="https://img.shields.io/badge/Interface-CLI-lightgrey"/>
+        <img src="https://img.shields.io/badge/Support-Multi--Database-orange"/>
+        <img src="https://img.shields.io/badge/License-MIT-yellow"/>
+</p>
 
 Aplicación CLI desarrollada en **PHP** para gestionar usuarios en distintos sistemas de bases de datos (**MySQL, MariaDB, PostgreSQL y MongoDB**) utilizando **arquitectura hexagonal**, **POO** y principios **SOLID**.
 
