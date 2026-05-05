@@ -263,8 +263,6 @@ Para añadir un nuevo gestor:
 
 ## 📌 Mejoras futuras
 
-## 📌 Mejoras futuras
-
 El proyecto está diseñado para ser extensible. A continuación se listan posibles evoluciones, ordenadas por impacto y complejidad:
 
 ---
